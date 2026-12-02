@@ -8,15 +8,23 @@ Voreingestellte Branche: **Künstliche Intelligenz & Zukunftstechnologien** (im 
 
 ## Das Dashboard (Kommandozentrale)
 
-Die Startseite ist eine dunkle **Kommandozentrale**. Oben stehen die Kennzahlen, darunter das **Agenten-Netzwerk**:
-Jeder Agent ist ein leuchtender Knoten mit Statuslicht, Fortschrittsring und seiner aktuellen Aufgabe. Die Knoten
-sind in Ablauf-Reihenfolge verbunden (Trend-Scout → Leitstand → Skript → Stimme → Material → Render → **Du**
-(Freigabe) → Upload → Cloud mit YouTube · TikTok · Instagram).
+Die Startseite ist eine dunkle **Kommandozentrale**. Oben stehen die Kennzahlen, darunter die **Firmenzentrale**:
+ein modernes Bürogebäude (weiße Geschossbänder, Glasfassade, runder Eingangsturm), von vorne und leicht von oben
+gesehen. Jede Etage ist ein Bereich, jede Abteilung ein Glasbüro mit ihrem Agenten am Schreibtisch:
 
-Videos sind **Datenpakete**: Sie gleiten die Verbindungen entlang und kreisen um den Agenten, der gerade an ihnen
-arbeitet. Veröffentlichte Videos fliegen in die Cloud. Unten hängt der **Automator** mit allen Automatisierungen als
-kleinen Knoten; gestrichelte Linien zeigen, welches Ereignis eine Automatisierung auslöst. Die Ansicht ist fest
-(kein Scrollen oder Zoomen) und wird auf dem Handy senkrecht.
+| Etage | Abteilungen |
+|---|---|
+| 3. OG Strategie | Trend-Radar (Trend-Scout), Leitstand (Produktionsleiter) |
+| 2. OG Kreativ | Skript, Tonstudio (Sprecher), Bildarchiv (Bild-Redakteur) |
+| 1. OG Produktion | Schnitt & Render (Cutter), Freigabe (**Du**), Versand (Publisher) |
+| EG | Lobby, Automations-Werk mit deinen Automatisierungen |
+
+Arbeitet ein Agent, leuchtet sein Büro, er tippt und ein Fortschrittsbalken läuft. Videos sind kleine **Karten**, die
+von Büro zu Büro wandern; veröffentlichte Videos fliegen zur Antenne auf dem Dach („… online“). Rechts zeigt pro
+Etage eine Tafel den Status jeder Abteilung. Oben rechts schaltest du zwischen **Tag**, **Nacht** und **Auto**
+(nach Uhrzeit) um. Ein Klick auf ein Büro öffnet den Agenten, auf eine Videokarte das Video, auf die Freigabe das
+nächste Video zum Prüfen, auf das Automations-Werk deine Automatisierungen und auf die Antenne die veröffentlichten
+Videos.
 
 Der **Video-Tracker** zeigt für jedes Video eine 8-Schritt-Fortschrittsleiste, den aktuellen Schritt, welcher Agent
 gerade was damit macht, Fehler oder Wartezeit auf deine Freigabe. Ein Klick öffnet das Video, ein Klick auf eine
